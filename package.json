@@ -1,0 +1,13 @@
+{
+  "name": "yami-ronin-shadow",
+  "version": "0.1.0",
+  "description": "Turn-based Edo-era samurai battler for the browser.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bun build src/main.ts --outdir dist --target browser --minify && cp -r public/. dist/",
+    "dev": "bun build src/main.ts --outdir dist --target browser --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test"
+  }
+}
